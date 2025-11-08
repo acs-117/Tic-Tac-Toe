@@ -1,0 +1,45 @@
+
+body {
+    background: linear-gradient(to right, rgba(55, 89, 228, 1), rgba(43, 43, 178));
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1 {
+    color: rgb(27, 27, 110);
+    font-size: 70px;
+    margin-bottom: 100px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: 200;
+}
+
+h3 {
+    font-size: 30px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: 200;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 60px;
+}
+
+
+button {
+    background: linear-gradient(to bottom, rgba(43, 43, 178) , rgb(35, 35, 146));
+    height: 120px;
+    width: 120px;
+
+    border: none;
+    outline: none;
+    border-radius: 10%;
+
+    color: rgb(255, 76, 76);
+    font-size: 30px;
+}
